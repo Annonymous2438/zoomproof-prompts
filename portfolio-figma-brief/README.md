@@ -2,7 +2,7 @@
 
 Every prompt from the Zoomproof video, in the order I used them.
 
-▶ Watch the video: _(link added after upload)_
+▶ Watch the video: https://youtu.be/7RE2E7Vaz7s
 🌐 The live site: https://abrar-ullah-portfolio.vercel.app
 
 ---
